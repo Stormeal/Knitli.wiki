@@ -4,7 +4,7 @@ These recommendations below are simply what is it, a recommendation. You, as a d
 * **Angular Language Service** (ID: angular.ng-template)
 * **Angular Snippets** (ID: johnpapa.angular2)
 * **C#** (ID: ms-dotnettools.csharp)
-* **C# Extensions **(ID: kreativ-software.csharpextensions)
+* **C# Extensions**(ID: kreativ-software.csharpextensions)
 * **ESLint** (ID: dbaeumer.vscode-eslint)
 * **Material Icon Theme** (ID: pkief.material-icon-theme)
 * **NuGet Gallery** (ID: patcx.vscode-nuget-gallery)
